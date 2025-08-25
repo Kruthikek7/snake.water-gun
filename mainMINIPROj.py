@@ -30,12 +30,13 @@ else:
         print("You loose!")
     
     elif(computer == 0 and you ==-1):
-        print("You loose!")
+        print("You win!")
 
     
     elif(computer == 0 and you ==1):
-        print("You loose!")
+        print("You win!")
 
     else:
         print("something went wrong")
+
 
